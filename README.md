@@ -36,3 +36,13 @@ python -m src.train --epochs 20
 python -m src.train --data-dir path/to/RAVDESS --epochs 30
 pytest -v
 ```
+
+## Results & Visualizations
+
+| Model | Accuracy | Macro F1-Score |
+| --- | ---: | ---: |
+| **CNN-1D** *(Best)* | **0.9833** | **0.9833** |
+| **BiLSTM** | 0.9583 | 0.9587 |
+
+![Confusion Matrix](reports/figures/confusion_matrix.png)
+![Training Curves](reports/figures/training_curves.png)
